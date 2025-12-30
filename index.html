@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>موقع اياد لحاس</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            direction: rtl;
+        }
+
+        h1 {
+            margin-top: 20px;
+            font-size: 32px;
+        }
+
+        .info {
+            font-size: 18px;
+            line-height: 2;
+            margin-top: 20px;
+        }
+
+        .note {
+            margin-top: 20px;
+            font-size: 16px;
+            color: #333;
+        }
+
+        .images {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 40px;
+        }
+
+        .images img {
+            width: 180px;
+            height: auto;
+            margin: 10px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .images img:hover {
+            transform: scale(1.05);
+        }
+
+        /* متجاوب على الشاشات الصغيرة */
+        @media (max-width: 600px) {
+            .images img {
+                width: 45%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- العنوان -->
+    <h1>موقع اياد لحاس</h1>
+
+    <!-- النص -->
+    <div class="info">
+        الاسم : اياد لحاس<br>
+        القلب : ابن خليفة<br>
+        المهنة : عبد<br>
+        الأخت : شرموطة مصر<br>
+        رقمها :<br>
+        +20 10 05638743<br>
+        يوزر عبد جميل :<br>
+        @iyedXking
+    </div>
+
+    <div class="note">
+        ملاحظة: لي من يحتاج عبد يتواصل مع لحاس اياد
+    </div>
+
+    <!-- الصور في الأسفل -->
+    <div class="images">
+        <img src="img1.jpg" alt="صورة 1">
+        <img src="img2.jpg" alt="صورة 2">
+        <img src="img3.jpg" alt="صورة 3">
+        <img src="img4.jpg" alt="صورة 4">
+    </div>
+
+</body>
+</html>
